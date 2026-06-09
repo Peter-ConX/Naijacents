@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-naija-page text-naija-charcoal font-normal leading-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-medium;
+  }
+}
+
+@layer components {
+  .prose-naija {
+    @apply text-naija-charcoal leading-body;
+  }
+
+  .prose-naija h2 {
+    @apply mt-10 mb-4 text-xl font-medium text-naija-charcoal;
+  }
+
+  .prose-naija h3 {
+    @apply mt-8 mb-3 text-lg font-medium text-naija-charcoal;
+  }
+
+  .prose-naija p {
+    @apply mb-5 text-naija-charcoal;
+  }
+
+  .prose-naija ul,
+  .prose-naija ol {
+    @apply mb-5 ml-5 list-disc space-y-2;
+  }
+
+  .prose-naija a {
+    @apply text-naija-green underline underline-offset-2;
+  }
+
+  .prose-naija strong {
+    @apply font-medium;
+  }
+}
